@@ -34,11 +34,11 @@ print("\n--- INVOICE ---")
 for name, quantity, price in items:
     line_total = price * quantity
     subtotal += line_total
-    print("{}: {} x R {:.2f} = R {:.2f}".format(name, quantity, price, line_total))
+    print(f"{name}: {quantity} x R {price:.2f} = R {line_total:.2f}")
 
 vat = subtotal * 0.15
 total = subtotal + vat
 
-print("Subtotal: R {:.2f}".format(subtotal))
-print("VAT (15%): R {:.2f}".format(vat))
-print("Total: R {:.2f}".format(total))
+print(f"Subtotal: R {subtotal:.2f}")
+print(f"VAT (15%): R {vat:.2f}")
+print(f"Total: R {total:.2f}")
